@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/neha060705/Leetcode_daily_question/tree/master/0128-longest-consecutive-sequence) |
 | [0229-majority-element-ii](https://github.com/neha060705/Leetcode_daily_question/tree/master/0229-majority-element-ii) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/neha060705/Leetcode_daily_question/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0771-jewels-and-stones](https://github.com/neha060705/Leetcode_daily_question/tree/master/0771-jewels-and-stones) |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/neha060705/Leetcode_daily_question/tree/master/0961-n-repeated-element-in-size-2n-array) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/neha060705/Leetcode_daily_question/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3483-unique-3-digit-even-numbers](https://github.com/neha060705/Leetcode_daily_question/tree/master/3483-unique-3-digit-even-numbers) |
@@ -123,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/neha060705/Leetcode_daily_question/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/neha060705/Leetcode_daily_question/tree/master/0022-generate-parentheses) |
 | [0067-add-binary](https://github.com/neha060705/Leetcode_daily_question/tree/master/0067-add-binary) |
+| [0771-jewels-and-stones](https://github.com/neha060705/Leetcode_daily_question/tree/master/0771-jewels-and-stones) |
 | [0856-score-of-parentheses](https://github.com/neha060705/Leetcode_daily_question/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/neha060705/Leetcode_daily_question/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1108-defanging-an-ip-address](https://github.com/neha060705/Leetcode_daily_question/tree/master/1108-defanging-an-ip-address) |
