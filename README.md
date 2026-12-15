@@ -135,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0856-score-of-parentheses](https://github.com/neha060705/Leetcode_daily_question/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/neha060705/Leetcode_daily_question/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1108-defanging-an-ip-address](https://github.com/neha060705/Leetcode_daily_question/tree/master/1108-defanging-an-ip-address) |
+| [1844-replace-all-digits-with-characters](https://github.com/neha060705/Leetcode_daily_question/tree/master/1844-replace-all-digits-with-characters) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/neha060705/Leetcode_daily_question/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/neha060705/Leetcode_daily_question/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/neha060705/Leetcode_daily_question/tree/master/2243-calculate-digit-sum-of-a-string) |
